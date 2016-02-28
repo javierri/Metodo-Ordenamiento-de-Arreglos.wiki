@@ -5,4 +5,4 @@ Metodo Ordenamiento de Arreglos en Python
   * [https://repl.it/Bqop/1](https://repl.it/Bqop/1)... Usando la función min
   * [https://repl.it/Bqop/2](https://repl.it/Bqop/2)... Usando definicion de funciones
 1. Método de Inserción
-  * [https://repl.it/BqtS](https://repl.it/BqtS)... Inserta en posición
+  * [https://repl.it/BqtS/1](https://repl.it/BqtS/1)... Inserta en posición
